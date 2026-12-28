@@ -1,5 +1,7 @@
-"""Exact minimum set cover: rarest-element relabel, domination pruning, packed-gain greedy UB, packing LB, iterative-deepening DFS branching on rarest uncovered element with gain buckets, dominance skip and failed-state memo."""
-DOM=True
+"""Exact minimum set cover: rarest-element relabel, domination pruning,
+packed-gain greedy UB, packing LB, iterative-deepening DFS branching on
+rarest uncovered element with gain buckets, dominance skip, failed memo."""
+DOM=True  # dominance skip in DFS branch enumeration
 def solve_one(U, masks):
     full=(1<<U)-1; union=0
     for m in masks: union|=m
